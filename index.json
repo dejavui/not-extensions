@@ -23174,13 +23174,13 @@
         "name": "MoeTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.moetruyen",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/108fbf9-1/tachiyomi-vi.moetruyen-v1.6.23.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/1b8265c/tachiyomi-vi.moetruyen-v1.6.24.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/moetruyen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/108fbf9-1/tachiyomi-vi.moetruyen-v1.6.23.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/1b8265c/tachiyomi-vi.moetruyen-v1.6.24.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106024",
+        "versionName": "1.6.24",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -23997,13 +23997,13 @@
         "name": "TuiTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.tuitruyen",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/108fbf9-1/tachiyomi-vi.tuitruyen-v1.6.7.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/1b8265c/tachiyomi-vi.tuitruyen-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/tuitruyen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/108fbf9-1/tachiyomi-vi.tuitruyen-v1.6.7.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/1b8265c/tachiyomi-vi.tuitruyen-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {

@@ -3565,13 +3565,13 @@
         "name": "Hitomi",
         "packageName": "eu.kanade.tachiyomi.extension.all.hitomi",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/108fbf9-0/tachiyomi-all.hitomi-v1.6.46.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/6f4be5f/tachiyomi-all.hitomi-v1.6.47.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/hitomi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/108fbf9-0/tachiyomi-all.hitomi-v1.6.46.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/6f4be5f/tachiyomi-all.hitomi-v1.6.47.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106046",
-        "versionName": "1.6.46",
+        "versionCode": "106047",
+        "versionName": "1.6.47",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {

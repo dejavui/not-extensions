@@ -22491,20 +22491,20 @@
         "name": "DocTruyen3Q",
         "packageName": "eu.kanade.tachiyomi.extension.vi.doctruyen3q",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.doctruyen3q-v1.6.45.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/e9ec0ab/tachiyomi-vi.doctruyen3q-v1.6.46.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/doctruyen3q/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.doctruyen3q-v1.6.45.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/e9ec0ab/tachiyomi-vi.doctruyen3q-v1.6.46.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106045",
-        "versionName": "1.6.45",
+        "versionCode": "106046",
+        "versionName": "1.6.46",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "6168143505244976507",
             "name": "DocTruyen3Q",
             "language": "vi",
-            "homeUrl": "https://doctruyen3qhub.club"
+            "homeUrl": "https://doctruyen3qhub.co"
           }
         ]
       },
@@ -22533,20 +22533,20 @@
         "name": "Dua Leo Truyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.dualeotruyen",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.dualeotruyen-v1.6.42.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/e9ec0ab/tachiyomi-vi.dualeotruyen-v1.6.43.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/dualeotruyen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.dualeotruyen-v1.6.42.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/e9ec0ab/tachiyomi-vi.dualeotruyen-v1.6.43.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106042",
-        "versionName": "1.6.42",
+        "versionCode": "106043",
+        "versionName": "1.6.43",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "1039830224122325226",
             "name": "D\u01b0a Leo Truy\u1ec7n",
             "language": "vi",
-            "homeUrl": "https://dualeotruyentj.com"
+            "homeUrl": "https://dualeotruyenzp.com"
           }
         ]
       },
@@ -23016,13 +23016,13 @@
         "name": "LXManga",
         "packageName": "eu.kanade.tachiyomi.extension.vi.lxhentai",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.lxhentai-v1.6.45.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/e9ec0ab/tachiyomi-vi.lxhentai-v1.6.46.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/lxhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.lxhentai-v1.6.45.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/e9ec0ab/tachiyomi-vi.lxhentai-v1.6.46.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106045",
-        "versionName": "1.6.45",
+        "versionCode": "106046",
+        "versionName": "1.6.46",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -23977,20 +23977,20 @@
         "name": "Truyen tranh dam my",
         "packageName": "eu.kanade.tachiyomi.extension.vi.truyentranhdammy",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/54e9ae1/tachiyomi-vi.truyentranhdammy-v1.6.68.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/e9ec0ab/tachiyomi-vi.truyentranhdammy-v1.6.69.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/truyentranhdammy/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/54e9ae1/tachiyomi-vi.truyentranhdammy-v1.6.68.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/e9ec0ab/tachiyomi-vi.truyentranhdammy-v1.6.69.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106068",
-        "versionName": "1.6.68",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "3809566188515992024",
             "name": "Truy\u1ec7n tranh \u0111am m\u1ef9",
             "language": "vi",
-            "homeUrl": "https://truyentranhdammyy.site"
+            "homeUrl": "https://truyentranhdammy.site"
           }
         ]
       },

@@ -22446,6 +22446,27 @@
         ]
       },
       {
+        "name": "DeDe",
+        "packageName": "eu.kanade.tachiyomi.extension.vi.dede",
+        "resources": {
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/a42e4dd/tachiyomi-vi.dede-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/dede/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/a42e4dd/tachiyomi-vi.dede-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "9145562989892633100",
+            "name": "DeDe",
+            "language": "vi",
+            "homeUrl": "https://www.dede.city"
+          }
+        ]
+      },
+      {
         "name": "Dilib",
         "packageName": "eu.kanade.tachiyomi.extension.vi.dilib",
         "resources": {
@@ -22547,6 +22568,27 @@
             "name": "Fantastic Dreamers",
             "language": "vi",
             "homeUrl": "https://fdreamers.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "FapManga",
+        "packageName": "eu.kanade.tachiyomi.extension.vi.fapmanga",
+        "resources": {
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/a42e4dd/tachiyomi-vi.fapmanga-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/fapmanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/a42e4dd/tachiyomi-vi.fapmanga-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8874628939406641898",
+            "name": "FapManga",
+            "language": "vi",
+            "homeUrl": "https://fapmanga.com"
           }
         ]
       },

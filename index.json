@@ -1591,13 +1591,13 @@
         "name": "DouDouDoujin",
         "packageName": "eu.kanade.tachiyomi.extension.all.doudoudoujin",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-0/tachiyomi-all.doudoudoujin-v1.6.1.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-all.doudoudoujin-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/doudoudoujin/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-0/tachiyomi-all.doudoudoujin-v1.6.1.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-all.doudoudoujin-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -23100,13 +23100,13 @@
         "name": "MeDamTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.medamtruyen",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.medamtruyen-v1.6.15.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-vi.medamtruyen-v1.6.16.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/medamtruyen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.medamtruyen-v1.6.15.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-vi.medamtruyen-v1.6.16.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106015",
-        "versionName": "1.6.15",
+        "versionCode": "106016",
+        "versionName": "1.6.16",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -23494,13 +23494,13 @@
         "name": "Panomic",
         "packageName": "eu.kanade.tachiyomi.extension.vi.panomic",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.panomic-v1.6.12.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-vi.panomic-v1.6.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/panomic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.panomic-v1.6.12.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-vi.panomic-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -23683,13 +23683,13 @@
         "name": "SoaiCaComic",
         "packageName": "eu.kanade.tachiyomi.extension.vi.soaicacomic",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.soaicacomic-v1.6.11.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-vi.soaicacomic-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/soaicacomic/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.soaicacomic-v1.6.11.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-vi.soaicacomic-v1.6.12.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106011",
-        "versionName": "1.6.11",
+        "versionCode": "106012",
+        "versionName": "1.6.12",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -23725,13 +23725,13 @@
         "name": "Team Lanh Lung",
         "packageName": "eu.kanade.tachiyomi.extension.vi.teamlanhlung",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.teamlanhlung-v1.6.45.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-vi.teamlanhlung-v1.6.46.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/teamlanhlung/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.teamlanhlung-v1.6.45.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-vi.teamlanhlung-v1.6.46.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106045",
-        "versionName": "1.6.45",
+        "versionCode": "106046",
+        "versionName": "1.6.46",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -24082,13 +24082,13 @@
         "name": "TuSachXinhXinh",
         "packageName": "eu.kanade.tachiyomi.extension.vi.tusachxinhxinh",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.tusachxinhxinh-v1.6.9.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-vi.tusachxinhxinh-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/tusachxinhxinh/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/3b2a5eb-1/tachiyomi-vi.tusachxinhxinh-v1.6.9.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/5d3a3d0/tachiyomi-vi.tusachxinhxinh-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {

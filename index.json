@@ -1891,13 +1891,13 @@
         "name": "E-Hentai",
         "packageName": "eu.kanade.tachiyomi.extension.all.ehentai",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-0/tachiyomi-all.ehentai-v1.6.35.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-all.ehentai-v1.6.36.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/ehentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-0/tachiyomi-all.ehentai-v1.6.35.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-all.ehentai-v1.6.36.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106035",
-        "versionName": "1.6.35",
+        "versionCode": "106036",
+        "versionName": "1.6.36",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -3589,13 +3589,13 @@
         "name": "Hitomi",
         "packageName": "eu.kanade.tachiyomi.extension.all.hitomi",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-0/tachiyomi-all.hitomi-v1.6.47.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-all.hitomi-v1.6.48.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/hitomi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-0/tachiyomi-all.hitomi-v1.6.47.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-all.hitomi-v1.6.48.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106047",
-        "versionName": "1.6.47",
+        "versionCode": "106048",
+        "versionName": "1.6.48",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -7502,13 +7502,13 @@
         "name": "NHentai",
         "packageName": "eu.kanade.tachiyomi.extension.all.nhentai",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-0/tachiyomi-all.nhentai-v1.6.66.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-all.nhentai-v1.6.67.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/nhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-0/tachiyomi-all.nhentai-v1.6.66.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-all.nhentai-v1.6.67.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106066",
-        "versionName": "1.6.66",
+        "versionCode": "106067",
+        "versionName": "1.6.67",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -22361,13 +22361,13 @@
         "name": "Cuu Truyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.cuutruyen",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.cuutruyen-v1.6.6.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.cuutruyen-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/cuutruyen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.cuutruyen-v1.6.6.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.cuutruyen-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -22554,13 +22554,13 @@
         "name": "Fantastic Dreamers",
         "packageName": "eu.kanade.tachiyomi.extension.vi.fantasticdreamers",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.fantasticdreamers-v1.6.3.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.fantasticdreamers-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/fantasticdreamers/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.fantasticdreamers-v1.6.3.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.fantasticdreamers-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -22701,13 +22701,13 @@
         "name": "HentaiVN Is Real",
         "packageName": "eu.kanade.tachiyomi.extension.vi.hentaivnisreal",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.hentaivnisreal-v1.6.3.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.hentaivnisreal-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/hentaivnisreal/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.hentaivnisreal-v1.6.3.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.hentaivnisreal-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -23079,13 +23079,13 @@
         "name": "MatoDex",
         "packageName": "eu.kanade.tachiyomi.extension.vi.matodex",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.matodex-v1.6.2.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.matodex-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/matodex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.matodex-v1.6.2.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.matodex-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -23767,13 +23767,13 @@
         "name": "TheGioiTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.thegioitruyen",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.thegioitruyen-v1.6.1.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.thegioitruyen-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/thegioitruyen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.thegioitruyen-v1.6.1.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.thegioitruyen-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -23851,13 +23851,13 @@
         "name": "TruyenGGVN",
         "packageName": "eu.kanade.tachiyomi.extension.vi.truyenggvn",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.truyenggvn-v1.6.2.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.truyenggvn-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/truyenggvn/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.truyenggvn-v1.6.2.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.truyenggvn-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -23935,13 +23935,13 @@
         "name": "TruyenQQ.com.vn",
         "packageName": "eu.kanade.tachiyomi.extension.vi.truyenqqcomvn",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.truyenqqcomvn-v1.6.6.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.truyenqqcomvn-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/truyenqqcomvn/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.truyenqqcomvn-v1.6.6.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.truyenqqcomvn-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -24191,13 +24191,13 @@
         "name": "ViTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.vitruyen",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.vitruyen-v1.6.3.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.vitruyen-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/vitruyen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/05d95fc-1/tachiyomi-vi.vitruyen-v1.6.3.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/0ccc16d/tachiyomi-vi.vitruyen-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {

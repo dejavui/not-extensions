@@ -4709,13 +4709,13 @@
         "name": "Luscious",
         "packageName": "eu.kanade.tachiyomi.extension.all.luscious",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/82beb03-0/tachiyomi-all.luscious-v1.6.7.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/d818895/tachiyomi-all.luscious-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/luscious/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/82beb03-0/tachiyomi-all.luscious-v1.6.7.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/d818895/tachiyomi-all.luscious-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -23016,13 +23016,13 @@
         "name": "LXManga",
         "packageName": "eu.kanade.tachiyomi.extension.vi.lxhentai",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/82beb03-1/tachiyomi-vi.lxhentai-v1.6.46.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/d818895/tachiyomi-vi.lxhentai-v1.6.47.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/lxhentai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/82beb03-1/tachiyomi-vi.lxhentai-v1.6.46.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/d818895/tachiyomi-vi.lxhentai-v1.6.47.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106046",
-        "versionName": "1.6.46",
+        "versionCode": "106047",
+        "versionName": "1.6.47",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {

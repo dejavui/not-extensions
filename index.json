@@ -11926,13 +11926,13 @@
         "name": "Comix",
         "packageName": "eu.kanade.tachiyomi.extension.en.comix",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-0/tachiyomi-en.comix-v1.6.70.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/cae52e0/tachiyomi-en.comix-v1.6.71.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/en/comix/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-0/tachiyomi-en.comix-v1.6.70.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/cae52e0/tachiyomi-en.comix-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {

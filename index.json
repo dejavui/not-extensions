@@ -3883,6 +3883,27 @@
         ]
       },
       {
+        "name": "Hotleak",
+        "packageName": "eu.kanade.tachiyomi.extension.all.hotleak",
+        "resources": {
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-all.hotleak-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/hotleak/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-all.hotleak-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2464906110644968706",
+            "name": "Hotleak",
+            "language": "all",
+            "homeUrl": "https://hotleak.vip"
+          }
+        ]
+      },
+      {
         "name": "IMHentai",
         "packageName": "eu.kanade.tachiyomi.extension.all.imhentai",
         "resources": {
@@ -6569,6 +6590,51 @@
         ]
       },
       {
+        "name": "MANGA Plus TV (unoriginal)",
+        "packageName": "eu.kanade.tachiyomi.extension.all.mangaplustv",
+        "resources": {
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-all.mangaplustv-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/mangaplustv/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-all.mangaplustv-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "8305105082034743630",
+            "name": "MANGA Plus TV (unoriginal)",
+            "language": "en",
+            "homeUrl": "https://mangaplus.shueisha.tv"
+          },
+          {
+            "id": "1844771494974585440",
+            "name": "MANGA Plus TV (unoriginal)",
+            "language": "ja",
+            "homeUrl": "https://mangaplus.shueisha.tv"
+          },
+          {
+            "id": "5776823106565051138",
+            "name": "MANGA Plus TV (unoriginal)",
+            "language": "vi",
+            "homeUrl": "https://mangaplus.shueisha.tv"
+          },
+          {
+            "id": "1095421494024431011",
+            "name": "MANGA Plus TV (unoriginal)",
+            "language": "th",
+            "homeUrl": "https://mangaplus.shueisha.tv"
+          },
+          {
+            "id": "5533540184990569430",
+            "name": "MANGA Plus TV (unoriginal)",
+            "language": "id",
+            "homeUrl": "https://mangaplus.shueisha.tv"
+          }
+        ]
+      },
+      {
         "name": "Mangas Sin Censura",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangasincensura",
         "resources": {
@@ -6632,13 +6698,13 @@
         "name": "MangaToon (Limited)",
         "packageName": "eu.kanade.tachiyomi.extension.all.mangatoon",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-0/tachiyomi-all.mangatoon-v1.6.4.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-all.mangatoon-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/mangatoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-0/tachiyomi-all.mangatoon-v1.6.4.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-all.mangatoon-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -6681,13 +6747,31 @@
             "id": "6666752184827525866",
             "name": "MangaToon (Limited)",
             "language": "fr",
-            "homeUrl": "https://mangatoon.mobi"
+            "homeUrl": "https://fr.mangatoon.mobi"
           },
           {
             "id": "2064722193112934135",
             "name": "MangaToon (Limited)",
             "language": "pt-BR",
             "homeUrl": "https://mangatoon.mobi"
+          },
+          {
+            "id": "4706687003046516958",
+            "name": "MangaToon (Limited)",
+            "language": "de",
+            "homeUrl": "https://de.mangatoon.mobi"
+          },
+          {
+            "id": "7748524994060137787",
+            "name": "MangaToon (Limited)",
+            "language": "it",
+            "homeUrl": "https://it.mangatoon.mobi"
+          },
+          {
+            "id": "1468518519731863485",
+            "name": "MangaToon (Limited)",
+            "language": "ar",
+            "homeUrl": "https://ar.mangatoon.mobi"
           }
         ]
       },
@@ -19322,6 +19406,27 @@
         ]
       },
       {
+        "name": "Pornhwa.pro",
+        "packageName": "eu.kanade.tachiyomi.extension.en.pornhwapro",
+        "resources": {
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-en.pornhwapro-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/en/pornhwapro/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-en.pornhwapro-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "7147911467408083127",
+            "name": "Pornhwa.pro",
+            "language": "en",
+            "homeUrl": "https://pornhwa.pro"
+          }
+        ]
+      },
+      {
         "name": "Pornhwaz",
         "packageName": "eu.kanade.tachiyomi.extension.en.pornhwaz",
         "resources": {
@@ -21003,6 +21108,27 @@
             "name": "Tinyview",
             "language": "en",
             "homeUrl": "https://tinyview.com"
+          }
+        ]
+      },
+      {
+        "name": "Toondex",
+        "packageName": "eu.kanade.tachiyomi.extension.en.toondex",
+        "resources": {
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-en.toondex-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/en/toondex/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-en.toondex-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "4406563435177008261",
+            "name": "Toondex",
+            "language": "en",
+            "homeUrl": "https://toondex.xyz"
           }
         ]
       },
@@ -23021,13 +23147,13 @@
         "name": "MiMiHentai",
         "packageName": "eu.kanade.tachiyomi.extension.vi.mimihentai",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.mimihentai-v1.6.8.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-vi.mimihentai-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/mimihentai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.mimihentai-v1.6.8.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/8ea5c06/tachiyomi-vi.mimihentai-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {

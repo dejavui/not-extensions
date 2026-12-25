@@ -1918,13 +1918,13 @@
         "name": "E-Hentai",
         "packageName": "eu.kanade.tachiyomi.extension.all.ehentai",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/a735951/tachiyomi-all.ehentai-v1.6.37.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/387baa4/tachiyomi-all.ehentai-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/ehentai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/a735951/tachiyomi-all.ehentai-v1.6.37.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/387baa4/tachiyomi-all.ehentai-v1.6.1.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106037",
-        "versionName": "1.6.37",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -3637,13 +3637,13 @@
         "name": "Hitomi",
         "packageName": "eu.kanade.tachiyomi.extension.all.hitomi",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/a735951/tachiyomi-all.hitomi-v1.6.48.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/387baa4/tachiyomi-all.hitomi-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/hitomi/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/a735951/tachiyomi-all.hitomi-v1.6.48.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/387baa4/tachiyomi-all.hitomi-v1.6.1.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106048",
-        "versionName": "1.6.48",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -7502,13 +7502,13 @@
         "name": "NHentai",
         "packageName": "eu.kanade.tachiyomi.extension.all.nhentai",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/a735951/tachiyomi-all.nhentai-v1.6.67.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/387baa4/tachiyomi-all.nhentai-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/nhentai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/a735951/tachiyomi-all.nhentai-v1.6.67.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/387baa4/tachiyomi-all.nhentai-v1.6.1.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106067",
-        "versionName": "1.6.67",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {

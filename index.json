@@ -348,13 +348,13 @@
         "name": "AllPornComics.co",
         "packageName": "eu.kanade.tachiyomi.extension.all.allporncomicsco",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/5baf607/tachiyomi-all.allporncomicsco-v1.6.70.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-all.allporncomicsco-v1.6.71.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/allporncomicsco/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/5baf607/tachiyomi-all.allporncomicsco-v1.6.70.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-all.allporncomicsco-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -3862,13 +3862,13 @@
         "name": "Honeytoon",
         "packageName": "eu.kanade.tachiyomi.extension.all.honeytoon",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-0/tachiyomi-all.honeytoon-v1.6.2.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-all.honeytoon-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/honeytoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-0/tachiyomi-all.honeytoon-v1.6.2.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-all.honeytoon-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -4087,13 +4087,13 @@
         "name": "Jago Dibuja",
         "packageName": "eu.kanade.tachiyomi.extension.all.jagodibuja",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/7ad615c/tachiyomi-all.jagodibuja-v1.6.1.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-all.jagodibuja-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/jagodibuja/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/7ad615c/tachiyomi-all.jagodibuja-v1.6.1.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-all.jagodibuja-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -14082,20 +14082,20 @@
         "name": "ToonHey",
         "packageName": "eu.kanade.tachiyomi.extension.en.heytoon",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-0/tachiyomi-en.heytoon-v1.6.1.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-en.heytoon-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/en/heytoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-0/tachiyomi-en.heytoon-v1.6.1.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-en.heytoon-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "5192468917881435636",
             "name": "ToonHey",
             "language": "en",
-            "homeUrl": "https://toonhey.com"
+            "homeUrl": "https://toonhey.net"
           }
         ]
       },
@@ -17797,13 +17797,13 @@
         "name": "ManhuaHot",
         "packageName": "eu.kanade.tachiyomi.extension.en.manhuahot",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/5baf607/tachiyomi-en.manhuahot-v1.6.69.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-en.manhuahot-v1.6.70.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/en/manhuahot/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/5baf607/tachiyomi-en.manhuahot-v1.6.69.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-en.manhuahot-v1.6.70.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106069",
-        "versionName": "1.6.69",
+        "versionCode": "106070",
+        "versionName": "1.6.70",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -20363,13 +20363,13 @@
         "name": "RokariComics",
         "packageName": "eu.kanade.tachiyomi.extension.en.rokaricomics",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/5baf607/tachiyomi-en.rokaricomics-v1.6.8.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-en.rokaricomics-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/en/rokaricomics/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/5baf607/tachiyomi-en.rokaricomics-v1.6.8.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-en.rokaricomics-v1.6.9.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -21738,13 +21738,13 @@
         "name": "VIZ",
         "packageName": "eu.kanade.tachiyomi.extension.en.vizshonenjump",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-en.vizshonenjump-v1.6.31.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-en.vizshonenjump-v1.6.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/en/vizshonenjump/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-en.vizshonenjump-v1.6.31.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-en.vizshonenjump-v1.6.32.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106031",
-        "versionName": "1.6.31",
+        "versionCode": "106032",
+        "versionName": "1.6.32",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -22168,20 +22168,20 @@
         "name": "Yaoihub",
         "packageName": "eu.kanade.tachiyomi.extension.en.yaoihub",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/7ad615c/tachiyomi-en.yaoihub-v1.6.69.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-en.yaoihub-v1.6.70.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/en/yaoihub/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/7ad615c/tachiyomi-en.yaoihub-v1.6.69.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-en.yaoihub-v1.6.70.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106069",
-        "versionName": "1.6.69",
+        "versionCode": "106070",
+        "versionName": "1.6.70",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "6718273076571980404",
             "name": "Yaoihub",
             "language": "en",
-            "homeUrl": "https://yaoihub.io"
+            "homeUrl": "https://yaoihub.me"
           }
         ]
       },
@@ -22586,27 +22586,6 @@
         ]
       },
       {
-        "name": "Dilib",
-        "packageName": "eu.kanade.tachiyomi.extension.vi.dilib",
-        "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.dilib-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/dilib/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.dilib-v1.6.3.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "4436086462808946847",
-            "name": "Dilib",
-            "language": "vi",
-            "homeUrl": "https://dilib.vn"
-          }
-        ]
-      },
-      {
         "name": "DocTruyen3Q",
         "packageName": "eu.kanade.tachiyomi.extension.vi.doctruyen3q",
         "resources": {
@@ -22754,27 +22733,6 @@
         ]
       },
       {
-        "name": "HangTruyenOnline",
-        "packageName": "eu.kanade.tachiyomi.extension.vi.hangtruyenonline",
-        "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.hangtruyenonline-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/hangtruyenonline/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.hangtruyenonline-v1.6.1.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "2658264403201402304",
-            "name": "HangTruyenOnline",
-            "language": "vi",
-            "homeUrl": "https://hangtruyen.online"
-          }
-        ]
-      },
-      {
         "name": "HentaiBox",
         "packageName": "eu.kanade.tachiyomi.extension.vi.hentaibox",
         "resources": {
@@ -22820,9 +22778,9 @@
         "name": "HentaiVN Is Real",
         "packageName": "eu.kanade.tachiyomi.extension.vi.hentaivnisreal",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.hentaivnisreal-v1.6.4.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.hentaivnisreal-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/hentaivnisreal/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.hentaivnisreal-v1.6.4.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.hentaivnisreal-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -23195,12 +23153,33 @@
         ]
       },
       {
+        "name": "ManhuaVN",
+        "packageName": "eu.kanade.tachiyomi.extension.vi.manhuavn",
+        "resources": {
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.manhuavn-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/manhuavn/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.manhuavn-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2947359002861621442",
+            "name": "ManhuaVN",
+            "language": "vi",
+            "homeUrl": "https://manhuavn2.com"
+          }
+        ]
+      },
+      {
         "name": "MatoDex",
         "packageName": "eu.kanade.tachiyomi.extension.vi.matodex",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/7ad615c/tachiyomi-vi.matodex-v1.6.3.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.matodex-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/matodex/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/7ad615c/tachiyomi-vi.matodex-v1.6.3.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.matodex-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -23345,13 +23324,13 @@
         "name": "MinoTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.minotruyen",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.minotruyen-v1.6.9.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.minotruyen-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/minotruyen/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.minotruyen-v1.6.9.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.minotruyen-v1.6.10.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106009",
-        "versionName": "1.6.9",
+        "versionCode": "106010",
+        "versionName": "1.6.10",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -23403,13 +23382,13 @@
         "name": "MToon",
         "packageName": "eu.kanade.tachiyomi.extension.vi.mtoon",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/5baf607/tachiyomi-vi.mtoon-v1.6.1.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.mtoon-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/mtoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/5baf607/tachiyomi-vi.mtoon-v1.6.1.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.mtoon-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -23424,13 +23403,13 @@
         "name": "NavyTeam",
         "packageName": "eu.kanade.tachiyomi.extension.vi.navyteam",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.navyteam-v1.6.3.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.navyteam-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/navyteam/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/f5138b5-1/tachiyomi-vi.navyteam-v1.6.3.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.navyteam-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -24222,13 +24201,13 @@
         "name": "TuSachXinhXinh",
         "packageName": "eu.kanade.tachiyomi.extension.vi.tusachxinhxinh",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/7ad615c/tachiyomi-vi.tusachxinhxinh-v1.6.11.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.tusachxinhxinh-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/tusachxinhxinh/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/7ad615c/tachiyomi-vi.tusachxinhxinh-v1.6.11.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ba9cfff/tachiyomi-vi.tusachxinhxinh-v1.6.12.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106011",
-        "versionName": "1.6.11",
+        "versionCode": "106012",
+        "versionName": "1.6.12",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {

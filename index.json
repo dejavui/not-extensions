@@ -24580,9 +24580,9 @@
         "name": "ViTruyen",
         "packageName": "eu.kanade.tachiyomi.extension.vi.vitruyen",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/38b2eb0/tachiyomi-vi.vitruyen-v1.6.5.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/ded49f2/tachiyomi-vi.vitruyen-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/vitruyen/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/38b2eb0/tachiyomi-vi.vitruyen-v1.6.5.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/ded49f2/tachiyomi-vi.vitruyen-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",

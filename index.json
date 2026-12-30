@@ -9344,13 +9344,13 @@
         "name": "Tappytoon",
         "packageName": "eu.kanade.tachiyomi.extension.all.tappytoon",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/43c9899-0/tachiyomi-all.tappytoon-v1.6.7.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/1a4778b/tachiyomi-all.tappytoon-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/tappytoon/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/43c9899-0/tachiyomi-all.tappytoon-v1.6.7.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/1a4778b/tachiyomi-all.tappytoon-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -9769,6 +9769,27 @@
             "name": "Twicomi",
             "language": "all",
             "homeUrl": "https://twicomi.com"
+          }
+        ]
+      },
+      {
+        "name": "X/Twitter",
+        "packageName": "eu.kanade.tachiyomi.extension.all.twitter",
+        "resources": {
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/1a4778b/tachiyomi-all.twitter-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/all/twitter/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/1a4778b/tachiyomi-all.twitter-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "9059534917929344604",
+            "name": "X/Twitter",
+            "language": "all",
+            "homeUrl": "https://x.com"
           }
         ]
       },
@@ -11869,13 +11890,13 @@
         "name": "BatCave",
         "packageName": "eu.kanade.tachiyomi.extension.en.batcave",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/77e171f/tachiyomi-en.batcave-v1.6.16.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/1a4778b/tachiyomi-en.batcave-v1.6.17.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/en/batcave/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/77e171f/tachiyomi-en.batcave-v1.6.16.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/1a4778b/tachiyomi-en.batcave-v1.6.17.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106016",
-        "versionName": "1.6.16",
+        "versionCode": "106017",
+        "versionName": "1.6.17",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -23321,13 +23342,13 @@
         "name": "LXManga",
         "packageName": "eu.kanade.tachiyomi.extension.vi.lxhentai",
         "resources": {
-          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/43c9899-1/tachiyomi-vi.lxhentai-v1.6.50.apk",
+          "apkUrl": "https://github.com/dejavui/not-extensions/releases/download/1a4778b/tachiyomi-vi.lxhentai-v1.6.51.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/dejavui/no-extensions@main/src/vi/lxhentai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/43c9899-1/tachiyomi-vi.lxhentai-v1.6.50.jar"
+          "jarUrl": "https://github.com/dejavui/not-extensions/releases/download/1a4778b/tachiyomi-vi.lxhentai-v1.6.51.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106050",
-        "versionName": "1.6.50",
+        "versionCode": "106051",
+        "versionName": "1.6.51",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
